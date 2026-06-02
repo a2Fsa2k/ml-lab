@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 import urllib.request
 
-url = "https://raw.githubusercontent.com/AdiPersonalWorks/Random/master/student_scores%20-%20student_scores.csv"
+url = "https://datasets.mlpack.org/Salary_Data.csv"
 Path("data").mkdir(exist_ok=True)
 Path("outputs").mkdir(exist_ok=True)
 
